@@ -4,7 +4,7 @@ In This wiki you will find the Installing instructions and explanations about th
 
 The Main Sections are:
 
-1. Download de data (from Physionet to SciDB)
+1. [Download](https://github.com/davidgutierrez/HeartRatePatterns/wiki/Download)
 2. Identify SubArrays
 3. Generate Matrix
 4. Non-negative Matrix
