@@ -17,6 +17,6 @@ Libreria que permite conectarse a las bases de datos de physionet y realizar ana
 
 Libreria que permite conectarse a SciDB y realizar cargue de los datos, se utiliza la version que esta en Github *Devel* porque en estos momentos la version en los repositorios de python presenta problemas.
 
-En el archivo [LoadData](https://github.com/davidgutierrez/HeartRatePatterns/blob/master/Jupyter/LoadData.ipynb) se ve un Jupyter que contiene la explicacion de los prerequisitos necesarios para la carga de datos y algunos ejemplos de como estos son subidos
+En el archivo [LoadData.ipynb](https://github.com/davidgutierrez/HeartRatePatterns/blob/master/Jupyter/LoadData.ipynb) se ve un Jupyter que contiene la explicacion de los prerequisitos necesarios para la carga de datos y algunos ejemplos de como estos son subidos
 
 En el archivo [DataLoad.py](https://github.com/davidgutierrez/HeartRatePatterns/blob/master/Python/DataLoad.py) esta el codigo que se encarga tanto de descargar la información de Physionet, como de subirla a SciDB.
