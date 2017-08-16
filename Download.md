@@ -1,4 +1,4 @@
-En principio para probar la tesis se almacenaran los datos provenientes de https://physionet.org/physiobank/database/mimic2wdb/matched/ en una base de datos de arreglos, para el almacenamiento se usara SciDB
+El primer paso es almacenar los datos provenientes de https://physionet.org/physiobank/database/mimic2wdb/matched/ en una base de datos de arreglos llamada SciDB
 
 ### SciDB
 
