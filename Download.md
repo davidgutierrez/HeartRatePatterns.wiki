@@ -13,9 +13,9 @@ Como lenguaje principal en el desarrollo, se utiliza *Python*, debido a que exis
 Libreria que permite conectarse a las bases de datos de physionet y realizar analisis sobre los mismos
 
 
-#### SciDB-Py (https://github.com/Paradigm4/SciDB-Py/tree/devel)
+#### SciDB-Py (https://github.com/Paradigm4/SciDB-Py)
 
-Libreria que permite conectarse a SciDB y realizar cargue de los datos, se utiliza la version que esta en Github *Devel* porque en estos momentos la version en los repositorios de python presenta problemas.
+Libreria que permite conectarse a SciDB y realizar cargue de los datos.
 
 En el archivo [LoadData.ipynb](https://github.com/davidgutierrez/HeartRatePatterns/blob/master/Jupyter/LoadData.ipynb) se ve un Jupyter que contiene la explicacion de los prerequisitos necesarios para la carga de datos y algunos ejemplos de como estos son subidos
 
