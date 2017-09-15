@@ -1,8 +1,8 @@
-El primer paso es almacenar los datos provenientes de https://physionet.org/physiobank/database/mimic2wdb/matched/ en una base de datos de arreglos llamada SciDB
+El primer paso es almacenar los datos provenientes de [MIMIC-III](https://physionet.org/physiobank/database/mimic3wdb/matched/) en una base de datos de arreglos llamada SciDB
 
-### SciDB
+### SciDB (https://paradigm4.atlassian.net/wiki/spacedirectory/view.action)
 
-Es una sistema de manejo de datos en forma de arreglos (Array DBMS), que permite almacenar gran cantidad de arreglos del tamaño de big data. para facilitar la instalacion, se utiliza una de las maquinas virtuales que ya se encuentran configuradas con SciDB por los desarrolladores de SciDB (Paradigm4) en https://drive.google.com/drive/u/0/folders/0B7yt0n33Us0rT1FJdmxFV2g0OHc.
+Es una sistema de manejo de datos en forma de arreglos (Array DBMS), que permite almacenar gran cantidad de arreglos del tamaño de big data. para facilitar la instalacion, se utiliza una de las maquinas virtuales que ya se encuentran configuradas con SciDB por los desarrolladores de SciDB (Paradigm4) en google Drive: [Version 15.12](https://drive.google.com/drive/u/0/folders/0B7yt0n33Us0rT1FJdmxFV2g0OHc) y [Version 16.9](https://drive.google.com/drive/u/0/folders/0BzNaZtoQsmy2aGNoaV9Kdk5YZEE).
 
 ### Lenguaje y Librerias
 
