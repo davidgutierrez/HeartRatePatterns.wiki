@@ -4,6 +4,16 @@ El primer paso es almacenar los datos provenientes de [MIMIC-III](https://physio
 
 Es una sistema de manejo de datos en forma de arreglos (Array DBMS), que permite almacenar gran cantidad de arreglos del tamaño de big data. para facilitar la instalacion, se utiliza una de las maquinas virtuales que ya se encuentran configuradas con SciDB por los desarrolladores de SciDB (Paradigm4) en google Drive: [Version 15.12](https://drive.google.com/drive/u/0/folders/0B7yt0n33Us0rT1FJdmxFV2g0OHc) y [Version 16.9](https://drive.google.com/drive/u/0/folders/0BzNaZtoQsmy2aGNoaV9Kdk5YZEE).
 
+#### Cambiar el Tamaño del Disco Duro
+
+Si se descargara la totalidad de los datos que existen en MIMIC-III serian 3TB y el tamaño del disco con el que vienen esas maquinas es 20GB podemos cambiar el tamaño del disco con los siguientes comandos:
+
+    VBoxManage clonehd "source.vmdk" "cloned.vdi" --format vdi
+    VBoxManage modifyhd "cloned.vdi" --resize 51200
+    VBoxManage clonehd "cloned.vdi" "resized.vmdk" --format vmdk
+
+y después con Gparted, se puede Crecer el tamaño del DD y incluso generar una partición SWAP
+
 ### Lenguaje y Librerias
 
 Como lenguaje principal en el desarrollo, se utiliza *Python*, debido a que existen 2 librerias escritas en este lenguaje:
