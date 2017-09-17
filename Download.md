@@ -18,15 +18,21 @@ y después con Gparted, se puede Crecer el tamaño del DD y incluso generar una 
 
 Como lenguaje principal en el desarrollo, se utiliza *Python*, debido a que existen 2 librerias escritas en este lenguaje:
 
-#### wfdb-python (https://github.com/MIT-LCP/wfdb-python)
+#### [wfdb-python](https://github.com/MIT-LCP/wfdb-python)
 
 Libreria que permite conectarse a las bases de datos de physionet y realizar analisis sobre los mismos
 
 
-#### SciDB-Py (https://github.com/Paradigm4/SciDB-Py)
+#### [SciDB-Py](https://github.com/Paradigm4/SciDB-Py)
 
 Libreria que permite conectarse a SciDB y realizar cargue de los datos.
 
+#### [qrs_detector](https://github.com/c-labpl/qrs_detector)
+[![DOI](https://zenodo.org/badge/55516257.svg)](https://zenodo.org/badge/latestdoi/55516257)
+
+Script que permite detectar los picos del QRS.
+
+### Explicacion
 En el archivo [LoadData.ipynb](https://github.com/davidgutierrez/HeartRatePatterns/blob/master/Jupyter/LoadData.ipynb) se ve un Jupyter que contiene la explicacion de los prerequisitos necesarios para la carga de datos y algunos ejemplos de como estos son subidos
 
 En el archivo [DataLoad.py](https://github.com/davidgutierrez/HeartRatePatterns/blob/master/Python/DataLoad.py) esta el codigo que se encarga tanto de descargar la información de Physionet, como de subirla a SciDB.
