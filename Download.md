@@ -32,6 +32,18 @@ Libreria que permite conectarse a SciDB y realizar cargue de los datos.
 
 Script que permite detectar los picos del QRS.
 
+#### [Sklearn](http://scikit-learn.org/stable/index.html)
+
+Librería con herramientas para mineria de datos y analisis de datos
+
+    sudo pip3 install sklearn
+
+#### [Oct2py](https://pypi.python.org/pypi/oct2py)
+
+Librería que sirve de puente de Python a GNU Octave
+
+    sudo pip3 install oct2py
+
 ### Explicacion
 En el archivo [LoadData.ipynb](https://github.com/davidgutierrez/HeartRatePatterns/blob/master/Jupyter/LoadData.ipynb) se ve un Jupyter que contiene la explicacion de los prerequisitos necesarios para la carga de datos y algunos ejemplos de como estos son subidos
 
