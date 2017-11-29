@@ -44,6 +44,10 @@ Librería que sirve de puente de Python a GNU Octave
 
     sudo pip3 install oct2py
 
+#### [mimic-code](https://github.com/MIT-LCP/mimic-code)
+
+No es una librería, pero si son los scripts que permiten llenar la base de datos de MIMIC y hacer análisis sobre los mismos.
+
 ### Explicacion
 En el archivo [LoadData.ipynb](https://github.com/davidgutierrez/HeartRatePatterns/blob/master/Jupyter/LoadData.ipynb) se ve un Jupyter que contiene la explicacion de los prerequisitos necesarios para la carga de datos y algunos ejemplos de como estos son subidos
 
