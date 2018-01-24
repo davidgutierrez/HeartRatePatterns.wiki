@@ -1,4 +1,5 @@
-El primer paso es almacenar los datos provenientes de [MIMIC-III](https://physionet.org/physiobank/database/mimic3wdb/matched/) en una base de datos de arreglos llamada SciDB
+## Maquina Virtual
+1. Se necesita una maquina virtual en este caso se utilizo Ubuntu 14.04 LTS y se utilizaron las maquinas que ofrece SciDB para almacenar los datos provenientes de [MIMIC-III](https://physionet.org/physiobank/database/mimic3wdb/matched/) para en un futuro trabajo almacenar estos en base de datos de arreglos llamada SciDB, **No se utilizo SciDB al final porque estaba causando demora en los analisis el usarlo, pero si la maquina virtual**
 
 ### SciDB (https://paradigm4.atlassian.net/wiki/spacedirectory/view.action)
 
